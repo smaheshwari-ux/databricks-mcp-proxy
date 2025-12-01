@@ -1,0 +1,13 @@
+# Databricks MCP Proxy Configuration
+
+command: ["uv", "run", "databricks-mcp-proxy"]
+
+env:
+  - name: DATABRICKS_HOST
+    value: "https://dbc-7eed8536-fee3.cloud.databricks.com/" 
+
+  - name: DATABRICKS_APP_URL
+    value: "https://mcp-matchmaven-1828447593585683.aws.databricksapps.com"
+
+  - name: DATABRICKS_SCOPES
+    value: "all-apis offline_access"
